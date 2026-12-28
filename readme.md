@@ -1,7 +1,7 @@
 # 🎨 Palette | Interactive Color Palette Generator
 
-🌐 <a href="https://davirigoyen.github.io/palette-generator/" target="_blank" rel="noopener noreferrer">Demo en vivo</a> |
-🎥 <a href="./docs/flujo-app.gif" target="_blank" rel="noopener noreferrer">Demostración</a>
+🌐 [Demo en vivo](https://davirigoyen.github.io/palette-generator/) |
+🎥 [Demostración](./docs/flujo-app.gif)
 
 ---
 
