@@ -1,8 +1,16 @@
-# 🎨 Palette
+# 🎨 Palette | Interactive Color Palette Generator
+
+🌐 [Demo en vivo](https://davirigoyen.github.io/palette-generator/) |
+💻 [Código fuente](https://github.com/davirigoyen/palette-generator) |
+🎥 [Demostración](./docs/flujo-app.gif)
+
+---
 
 ## 📖 <a id= "descripcion"></a> Descripción
 
-Palette es una aplicación web interactiva para la generación, exploración y gestión de paletas de colores.
+Palette es una aplicación web interactiva desarrollada con **HTML5, CSS3 y JavaScript vanilla**, que permite generar, personalizar, guardar y exportar paletas de colores en formatos HSL y HEX.
+
+El proyecto fue desarrollado como parte de mi formación en Desarrollo Full Stack con orientación a Inteligencia Artificial, con el objetivo de aplicar conocimientos de programación frontend, manipulación del DOM, gestión del estado, persistencia de datos y diseño de interfaces interactivas.
 
 La aplicación permite:
 
@@ -42,9 +50,9 @@ La aplicación permite:
 
 Puedes acceder a la aplicación desde cualquier navegador a partir del siguiente link: 
 
-🔗 **Acceso a la aplicación:**
+🔗 **Accedé a Palette y probá sus funcionalidades directamente desde el navegador:**
 
-https://davirigoyen.github.io/ProyectoM1_DavidIrigoyen/
+https://davirigoyen.github.io/palette-generator/
 
 ---
 
@@ -80,7 +88,7 @@ Antes de ejecutar el proyecto, asegúrate de tener instalado:
 Abrir una terminal y ejecutar:
 
 ```bash
-git clone https://github.com/davirigoyen/ProyectoM1_DavidIrigoyen.git
+git clone https://github.com/davirigoyen/palette-generator.git
 ```
 
 ---
@@ -88,7 +96,7 @@ git clone https://github.com/davirigoyen/ProyectoM1_DavidIrigoyen.git
 ### 2. Ingresar al directorio del proyecto
 
 ```bash
-cd ProyectoM1_DavidIrigoyen
+cd palette-generator
 ```
 
 ---
@@ -120,7 +128,7 @@ Archivo → Abrir carpeta
 Luego elegir la carpeta:
 
 ```text
-ProyectoM1_DavidIrigoyen
+palette-generator
 ```
 
 ---
