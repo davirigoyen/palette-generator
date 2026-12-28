@@ -459,4 +459,8 @@ Se utilizó para chequear posibles errores de estilos en Css, aunque no se encon
 
 ## <a id= "licencia"></a>📄 Licencia
 
-Este proyecto fue desarrollado con fines educativos y de formación profesional.
+Este proyecto está distribuido bajo la **Licencia MIT**.
+
+Puedes consultar los términos y condiciones de uso, modificación y distribución en el archivo [LICENSE](./LICENSE).
+
+Palette fue desarrollado por **David Irigoyen** en 2026 como parte de su formación profesional en Desarrollo Full Stack con orientación a Inteligencia Artificial.
